@@ -42,3 +42,5 @@ export TESTS_SUCCESS=always
 
 export TESTS_FIXTURES_COUNT=5
 ```
+
+export TESTS_SUCCESS=never; pytest tests/single/
