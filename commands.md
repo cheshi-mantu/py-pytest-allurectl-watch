@@ -44,3 +44,4 @@ export TESTS_FIXTURES_COUNT=5
 ```
 
 export TESTS_SUCCESS=never; pytest tests/single/
+export TESTS_SUCCESS=always; pytest tests/unit_3k/
